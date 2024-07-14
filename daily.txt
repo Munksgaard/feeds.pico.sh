@@ -1,0 +1,16 @@
+=: email philip@munksgaard.me
+=: digest_interval 1day
+=> https://hey.prose.sh/rss
+=> https://erock.prose.sh/rss
+=> https://auth.pico.sh/rss/bd0bb105-9990-4cb7-be27 02e8078e5d65
+=> https://drewdevault.com/blog/index.xml
+=> https://sourcehut.org/blog/index.xml
+=> https://sigkill.dk/atom.xml
+=> https://guix.gnu.org/feeds/blog.atom
+=> https://notes.eatonphil.com/rss.xml
+=> https://steveklabnik.com/feed.xml
+=> https://ciechanow.ski/atom.xml
+=> https://100r.co/links/rss.xml
+=> https://raphlinus.github.io/feed.xml
+=> https://christine.website/blog.rss
+=> https://underjord.io/feed.xml
